@@ -18,6 +18,8 @@ https://tokyocheapo.com/food-and-drink/drinking/beginners-guide-japanese-izakaya
 
 Marinade (optional!): Soyasoße, Mirin, Sake, Zucker, Misopaste
 
+Würzung: grobes Salz, feines Salz
+
 ### Meat
 * Chicken
 * Schweinebauch + Lauchzwiebel
@@ -168,6 +170,7 @@ Organic quality yes/no?
 * Weißkohl
 
 ### Basics
+* grobes Salz, feines Salz
 * Mehl
 * Eier
 * Soyasoße
