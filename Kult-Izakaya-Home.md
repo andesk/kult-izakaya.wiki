@@ -137,6 +137,9 @@ Tasks:
 * Teller spülen
 
 # Calculations & Costs
+## Price calculation
+Erste Idee: 1€ pro Spieß und 4€ für 5 bei "Moriawase" (Empfehlung/Kombination des Hauses)
+
 ## Consumptions calculation
 ### Time
 Fr Nachmittag => So Abend
