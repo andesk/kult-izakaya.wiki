@@ -5,10 +5,20 @@ Mjamm! The Hatsu is just delicious!
 
 # Learnings
 
+## General
+
 * ~6:30min from order to delivery
+* 60 Spieße in 1h => bei Auslastung ~1 Spieß pro Minute realistisch an Durchsatz (pro Grill)
 * Vegetables a bit too dry, we need to think about marinating.
 * Some products need a lot of salt
 * We need to avoid burning the skewers...
+
+# BBQ
+
+* Der Grill passt soweit von der Tiefe perfekt. Grob 12 Spieße.
+* Offen: wie handeln wir die Asche?
+* Offen: wieviele? Erste Idee: 3 Grills, 2 in Betrieb, dritter zum anheizen etc
+* Offen: Belastung für 3 Tage "Volllast"?
 
 # Consumption
 
