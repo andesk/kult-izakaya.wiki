@@ -41,4 +41,4 @@ Mjamm! The Hatsu is just delicious!
 ## Mixed
 
 * Cherrytomaten: 250g Schale für 7 Spieße mit je 4 Stück
-* Bacon: 1 "Packung" (100gr, aber kurze Scheiben, evtl. mehr einplanen) für 4 Spieße mit 4 "Umwickelungen". Ggf nur jede zweite Tomate wickeln (visuell ansprechend und günstiger)
+* Bacon: 1 "Packung" (100g, aber kurze Scheiben, evtl. mehr einplanen) für 4 Spieße mit 4 "Umwickelungen". Ggf nur jede zweite Tomate wickeln (visuell ansprechend und günstiger)
