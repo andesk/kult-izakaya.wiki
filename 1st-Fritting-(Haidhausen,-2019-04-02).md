@@ -36,3 +36,5 @@ Alles in Friteuse nach 4:30min und fertig nach 7:30
 
 ## Fragen an das Kult: 
 - Fett oder Öl, was ist für die Fetttonne besser?
+- Wo bestellt ihr Fleisch (Kühlkette, Hühnerherzen)?
+- Wie ist das Wunschszenario? Über Zentrallogistik oder eher getrennt?
