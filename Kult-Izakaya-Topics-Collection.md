@@ -10,7 +10,6 @@ Izakaya-Feeling auf dem Kulturspektakel: Angebot von Yakitori- und Kushikatsu-Sp
 ## What is an Izakaya
 https://tokyocheapo.com/food-and-drink/drinking/beginners-guide-japanese-izakaya/
 
-
 # Menu
 ## Yakitori
 ### Basics
