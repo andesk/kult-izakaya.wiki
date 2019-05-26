@@ -1,3 +1,8 @@
+## Todos bis nächstes Mal
+* Gigo: Din-Lang-Bestellzettel designen
+* Andes + Mel: Dekobestellungsfoo
+* Sven: Excel-Werte für Spieße
+
 ## Diskussionstodos:
 
 * Standort?
