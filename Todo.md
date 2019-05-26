@@ -1,6 +1,6 @@
 ## Todos bis nächstes Mal
 * Gigo: Din-Lang-Bestellzettel designen
-* Andes + Mel: Dekobestellungsfoo
+* Andes + Mel: Dekobestellungsfoo, Sakebestellungstheorie
 * Sven: Excel-Werte für Spieße
 
 ## Diskussionstodos:
