@@ -11,7 +11,7 @@
     * Pro: Bierzufuhr abgreifbar
     * Pro: Kühlanhänger
     * Contra: Grillqualm direkt unter des Hausmeisters Fenster
-  * vor der gr. Aula neben Craft Beer?
+  * vor der gr. Aula neben Craft Beer? << WINNER
     * Pro: Wasser in der Nähe
     * Pro: Bierzufuhr abgreifbar
     * Pro: Kühlanhänger
