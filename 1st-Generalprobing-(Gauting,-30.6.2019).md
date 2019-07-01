@@ -34,6 +34,7 @@ Logistik:
 - Idee zur Abarbeitung bei "Mischzetteln" zwischen Frittieren/Grillen:
   - Erst Frittieren, Grill Bestellung je nach Betriebsamkeit zurufen
   - Bei Ankunft rechts in die Queue, mehrere Stati von rechts nach links (Frittieren): neu, in Vorbereitung (Panierung), in Fritteuse; nach Auslieferung durchstreichen und a) an Grill übergeben falls relevant, zum Platz legen sonst
+- bei Hochlast sind 6 Kernmitarbeiter unabdingbar => 1-2 mehr, zumindest für Peakzeiten?
 
 Durchsatz:
 - neue Berechnungen gehen eher nicht von 8000 Spießen aus übers Wochenende, sondern ~1500
@@ -46,6 +47,7 @@ Durchsatz:
 # Offen
 - Öffnungszeiten für Sa (schon ab mittag oder etwas später, um Auskatern, Einkauf und Vorbereitungen sinnvoll durchführen zu können?) => Sonntag wird stressig genug...
 - Dekoration (Bilder, Glaswände, ...)
+- weitere Kernhelfer rekrutieren?
 
 # Feedback
 - insgesamt sehr positiv! :)
