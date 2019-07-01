@@ -1,5 +1,8 @@
 # Learnings
 
+Einkauf:
+- normaler Supermarkt wird nicht reichen, schon allein beim Gemüse
+
 Vorbereitung:
 - bessere Ordnung der Utensilien wird helfen ;)
 - wir brauchen hier früheren Startpunkt und mehr Teilnehmer zum schneiden/spießen
@@ -26,7 +29,7 @@ Neue Ideen für Material:
 - Metallspieße zum vorperforieren
 - "Sprühflaschen" für Salzwasser beim Grillen
 
-Logistik:
+Bestellungen-Logistik:
 - die Bestellzettel sind spitze!
 - Schwarz/blau für Bestellungen, rot für "abgearbeitet" klappt gut
 - Ergänzung nötig um Platznummer und Moriawase-Information für Preiskalkulation
@@ -50,6 +53,7 @@ Durchsatz:
 - Dekoration (Bilder, Glaswände, ...)
 - weitere Kernhelfer rekrutieren?
 - Rezepte ausdrucken (Menge/Spieße, Dipsoße, Panade, ...)
+- beim Einkauf auf Vorbestellung Vogel (Marco?) und Metro (Gemüse, Großteil Rest) verlassen? (Mi oder Do?)
 
 # Feedback
 - insgesamt sehr positiv! :)
