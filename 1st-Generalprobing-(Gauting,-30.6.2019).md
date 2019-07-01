@@ -32,16 +32,16 @@ Logistik:
 - Benötigen Erklärungen für "no double dip", "no dip für Grillage", etc 
 - Auswahl durch "Kunden" klappte gut
 - Idee zur Abarbeitung bei "Mischzetteln" zwischen Frittieren/Grillen:
-** Erst Frittieren, Grill Bestellung je nach Betriebsamkeit zurufen
-** Bei Ankunft rechts in die Queue, mehrere Stati von rechts nach links (Frittieren): neu, in Vorbereitung (Panierung), in Fritteuse; nach Auslieferung durchstreichen und a) an Grill übergeben falls relevant, zum Platz legen sonst
+  - Erst Frittieren, Grill Bestellung je nach Betriebsamkeit zurufen
+  - Bei Ankunft rechts in die Queue, mehrere Stati von rechts nach links (Frittieren): neu, in Vorbereitung (Panierung), in Fritteuse; nach Auslieferung durchstreichen und a) an Grill übergeben falls relevant, zum Platz legen sonst
 
 Durchsatz:
 - neue Berechnungen gehen eher nicht von 8000 Spießen aus übers Wochenende, sondern ~1500
 - Verteilung nach Kulthelfern: Freitag 1 : Samstag 2 : Sonntag 3
 - Produktpopularität:
-** Herzen beliebter als erwartet
-** "hinten": wohl Frühlingszwiebel, Zwiebel, Radieserl, Tomate beim Frittieren,...
-** "vorne": Chicken, Schweinebauch, Tomate beim Grillen,...
+  - Herzen beliebter als erwartet
+  - "hinten": wohl Frühlingszwiebel, Zwiebel, Radieserl, Tomate beim Frittieren,...
+  - "vorne": Chicken, Schweinebauch, Tomate beim Grillen,...
 
 # Offen
 - Öffnungszeiten für Sa (schon ab mittag oder etwas später, um Auskatern, Einkauf und Vorbereitungen sinnvoll durchführen zu können?) => Sonntag wird stressig genug...
