@@ -5,6 +5,7 @@ Vorbereitung:
 - wir brauchen hier früheren Startpunkt und mehr Teilnehmer zum schneiden/spießen
 - Lotuswurzel Spießung etwas mühsam
 - Bacon (verschiedene ausgewählt): welcher am besten? Eher dicker als zu dünn.
+- Rezepte ausdrucken hilft (Menge/Spieße, Dipsoße, Panade, ...)
 
 Grillerfahrungen:
 - Shiitake ist empfindlich: überhaupt anbieten?
@@ -44,10 +45,11 @@ Durchsatz:
   - "hinten": wohl Frühlingszwiebel, Zwiebel, Radieserl, Tomate beim Frittieren,...
   - "vorne": Chicken, Schweinebauch, Tomate beim Grillen,...
 
-# Offen
+# Offen/Neu
 - Öffnungszeiten für Sa (schon ab mittag oder etwas später, um Auskatern, Einkauf und Vorbereitungen sinnvoll durchführen zu können?) => Sonntag wird stressig genug...
 - Dekoration (Bilder, Glaswände, ...)
 - weitere Kernhelfer rekrutieren?
+- Rezepte ausdrucken (Menge/Spieße, Dipsoße, Panade, ...)
 
 # Feedback
 - insgesamt sehr positiv! :)
